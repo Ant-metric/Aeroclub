@@ -4,7 +4,7 @@ from pathlib import Path
 from PIL import Image
 
 root = Path(__file__).resolve().parent
-html_path = root / "AEREOCLUB.html"
+html_path = root / "index.html"
 backup_dir = root / "_backup"
 backup_dir.mkdir(exist_ok=True)
 if not (backup_dir / "AEREOCLUB.html").exists():
